@@ -1,0 +1,6 @@
+{
+  "name": "Zen Go - About Us",
+  "description": "About Us page for Zen Go, a Tokyo-based premium English-friendly private car service.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
